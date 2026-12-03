@@ -4,7 +4,7 @@
 
 | If you are… | Start here | Try this |
 | --- | --- | --- |
-| A storyteller | [Explore the public registry](public/POTIFY_CITY_REGISTRY_PUBLIC.json) | Choose a district or idea without treating it as a playable feature. |
+| A storyteller | [Browse 21 geography entries](public/POTIFY_CITY_PUBLIC_WORLD_BIBLE.md#03--districts-geography-and-transportation) · [Registry JSON](public/POTIFY_CITY_REGISTRY_PUBLIC.json) | Compare the design for Greenhouse Row (GEO-003) with the open layout question in GEO-021. |
 | A developer | [Preview the searchable world bible](#setup-and-usage) | Run the static site locally and check an entry. |
 | A player | [Visit the game repository](https://github.com/jonathanbabec5-hash/Potify) | Explore the playable baseline separately from planned ideas. |
 
